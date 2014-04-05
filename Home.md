@@ -1,5 +1,5 @@
 Welcome to the r-dataanalysis-tips wiki!
-
+[[Useful R tricks]]
 #  Graphs
 
 * [[Add minor ticks to ggplot2]]
