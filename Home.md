@@ -1,4 +1,4 @@
-Welcome to the r-dataanalysis-tips wiki!
+Welcome to the r-dataanalysis-tips wiki!  
 [[Useful R tricks]]
 #  Graphs
 
