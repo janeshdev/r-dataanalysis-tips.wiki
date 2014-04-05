@@ -1,0 +1,3 @@
+```s
+stopifnot(!badcondition)
+```
