@@ -6,3 +6,4 @@ Welcome to the r-dataanalysis-tips wiki!
 
 # Data analysis
 * [[Combine multiple data frames with same column name in R]]
+* [[Referencing a column with special characters]]
