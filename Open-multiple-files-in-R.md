@@ -1,6 +1,6 @@
 We could open multiple files at a time in R using the following syntax.
 
-```
+```s
 # Read all the temperature data ------------------
 library(plyr)
 mydata = plyr::ldply(list.files(
